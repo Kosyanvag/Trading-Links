@@ -1,0 +1,770 @@
+[
+  {
+    "id": 1,
+    "country": "Америка",
+    "league": "ЮЖ Америка",
+    "url": "https://www.conmebol.com"
+  },
+  {
+    "id": 2,
+    "country": "Мир",
+    "league": "Кубок Арабских стран",
+    "url": "https://www.goalzz.com"
+  },
+  {
+    "id": 3,
+    "country": "Австралия",
+    "league": "Чемпионат Австралии",
+    "url": "https://aleagues.com.au/alumni/"
+  },
+  {
+    "id": 4,
+    "country": "Австралия",
+    "league": "Чемпионат Австралии",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 5,
+    "country": "Австралия",
+    "league": "NPL",
+    "url": "https://www.nationalpremierleagues.com.au/"
+  },
+  {
+    "id": 6,
+    "country": "Австралия",
+    "league": "NPL 1",
+    "url": "https://capitalfootball.com.au/"
+  },
+  {
+    "id": 7,
+    "country": "Австралия",
+    "league": "NPL 2",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 8,
+    "country": "Австралия",
+    "league": "NPL NSW",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 9,
+    "country": "Австралия",
+    "league": "SAPL",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 10,
+    "country": "Австралия",
+    "league": "Тасмания Премьер Лига",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 11,
+    "country": "Австралия",
+    "league": "VPL",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 12,
+    "country": "Австралия",
+    "league": "FFA Cup",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 13,
+    "country": "Австралия",
+    "league": "Лига ГОЛД КОСТ",
+    "url": "https://www.myfootball.com.au"
+  },
+  {
+    "id": 14,
+    "country": "Австрия",
+    "league": "Чемпионаты Австрии",
+    "url": "https://www.bundesliga.at"
+  },
+  {
+    "id": 15,
+    "country": "Австрия",
+    "league": "Чемпионаты Австрии",
+    "url": "https://www.oefb.at"
+  },
+  {
+    "id": 16,
+    "country": "Австрия",
+    "league": "1-я Лига",
+    "url": "https://www.2liga.at/de"
+  },
+  {
+    "id": 17,
+    "country": "Азербайджан",
+    "league": "Азербайджан",
+    "url": "https://www.pfl.az"
+  },
+  {
+    "id": 18,
+    "country": "Азербайджан",
+    "league": "Азербайджан",
+    "url": "https://www.affa.az"
+  },
+  {
+    "id": 19,
+    "country": "Албания",
+    "league": "Албания",
+    "url": "https://www.fshf.org"
+  },
+  {
+    "id": 20,
+    "country": "Алжир",
+    "league": "Алжир",
+    "url": "https://www.lfp.dz"
+  },
+  {
+    "id": 21,
+    "country": "Англия",
+    "league": "Английский Чемпионат",
+    "url": "https://www.premierleague.com"
+  },
+  {
+    "id": 22,
+    "country": "Англия",
+    "league": "Английский Чемпионат",
+    "url": "https://www.espn.com"
+  },
+  {
+    "id": 23,
+    "country": "Англия",
+    "league": "Чемпионшип",
+    "url": "https://www.efl.com/"
+  },
+  {
+    "id": 24,
+    "country": "Англия",
+    "league": "1-я Лига",
+    "url": "https://www.efl.com/"
+  },
+  {
+    "id": 25,
+    "country": "Англия",
+    "league": "2-я Лига",
+    "url": "https://www.efl.com/"
+  },
+  {
+    "id": 26,
+    "country": "Англия",
+    "league": "ISTHMIAN LEAGUE",
+    "url": "https://www.isthmian.co.uk/"
+  },
+  {
+    "id": 27,
+    "country": "Англия",
+    "league": "Суперлига ЖЕН",
+    "url": "https://womenscompetitions.thefa.com/"
+  },
+  {
+    "id": 28,
+    "country": "Англия",
+    "league": "Северная Премьер Лига",
+    "url": "https://www.thenpl.co.uk/"
+  },
+  {
+    "id": 29,
+    "country": "Англия",
+    "league": "Южная Премьер Лига",
+    "url": "https://southern-football-league.co.uk/"
+  },
+  {
+    "id": 30,
+    "country": "Ангола",
+    "league": "Ангола",
+    "url": "https://faf.co.ao/"
+  },
+  {
+    "id": 31,
+    "country": "Андорра",
+    "league": "Андорра",
+    "url": "https://www.faf.ad"
+  },
+  {
+    "id": 32,
+    "country": "Аргентина",
+    "league": "Чемпионат Аргентини",
+    "url": "https://www.ligaprofesional.ar"
+  },
+  {
+    "id": 33,
+    "country": "Аргентина",
+    "league": "Чемпионат Аргентини",
+    "url": "https://www.afa.com.ar"
+  },
+  {
+    "id": 34,
+    "country": "Аргентина",
+    "league": "Кубок Аргентини",
+    "url": "https://www.copaargentina.org"
+  },
+  {
+    "id": 35,
+    "country": "Армения",
+    "league": "Армения",
+    "url": "https://www.ffa.am"
+  },
+  {
+    "id": 36,
+    "country": "Аруба",
+    "league": "Аруба",
+    "url": "https://avbaruba.com/"
+  },
+  {
+    "id": 37,
+    "country": "Африка",
+    "league": "Кубок Африканских Наций",
+    "url": "https://www.cafonline.com"
+  },
+  {
+    "id": 38,
+    "country": "Африка",
+    "league": "CAF",
+    "url": "https://www.cafonline.com"
+  },
+  {
+    "id": 39,
+    "country": "Дания",
+    "league": "Чемпионат Дании",
+    "url": "https://www.superliga.dk"
+  },
+  {
+    "id": 40,
+    "country": "Дания",
+    "league": "Чемпионат Дании",
+    "url": "https://www.dbu.dk"
+  },
+  {
+    "id": 41,
+    "country": "Дания",
+    "league": "1-й Дивизон",
+    "url": "https://www.1-division.dk/"
+  },
+  {
+    "id": 42,
+    "country": "Дания",
+    "league": "2-й Дивизон",
+    "url": "https://2-division.dk/"
+  },
+  {
+    "id": 43,
+    "country": "Дания",
+    "league": "Кубок Дании",
+    "url": "https://pokalturnering.dk/"
+  },
+  {
+    "id": 44,
+    "country": "Доминика",
+    "league": "Доминика",
+    "url": "https://www.dominicafa.com/"
+  },
+  {
+    "id": 45,
+    "country": "Доминиканская Республика",
+    "league": "Доминиканская Республика",
+    "url": "https://ligadominicanadefutbol.com/"
+  },
+  {
+    "id": 46,
+    "country": "Италия",
+    "league": "Серия А",
+    "url": "https://www.legaseriea.it"
+  },
+  {
+    "id": 47,
+    "country": "Италия",
+    "league": "Серия А",
+    "url": "https://www.gazzetta.it/"
+  },
+  {
+    "id": 48,
+    "country": "Италия",
+    "league": "Серия B",
+    "url": "https://www.legab.it"
+  },
+  {
+    "id": 49,
+    "country": "Италия",
+    "league": "Лига ПРО",
+    "url": "https://www.lega-pro.com"
+  },
+  {
+    "id": 50,
+    "country": "Италия",
+    "league": "Серия D",
+    "url": "https://seried.lnd.it/it/serie-d"
+  },
+  {
+    "id": 51,
+    "country": "Латвия",
+    "league": "Латвия",
+    "url": "https://www.lff.lv"
+  },
+  {
+    "id": 52,
+    "country": "Либерия",
+    "league": "Либерия",
+    "url": "https://lfa-lr.com/leagues/"
+  },
+  {
+    "id": 53,
+    "country": "Ливан",
+    "league": "Ливан",
+    "url": "https://the-lfa.com/"
+  },
+  {
+    "id": 54,
+    "country": "Литва",
+    "league": "Литва",
+    "url": "https://www.lff.lt"
+  },
+  {
+    "id": 55,
+    "country": "Лихтейнштейн",
+    "league": "Лихтейнштейн",
+    "url": "https://www.lfv.li"
+  },
+  {
+    "id": 56,
+    "country": "Люксембург",
+    "league": "Люксембург",
+    "url": "https://www.flf.lu"
+  },
+  {
+    "id": 57,
+    "country": "Мавритания",
+    "league": "Мавритания",
+    "url": "https://int.soccerway.com"
+  },
+  {
+    "id": 58,
+    "country": "Мадагаскар",
+    "league": "Мадагаскар",
+    "url": "https://fmf.mg/"
+  },
+  {
+    "id": 59,
+    "country": "Макао",
+    "league": "Макао",
+    "url": "https://www.macaufootball.com/"
+  },
+  {
+    "id": 60,
+    "country": "Малави",
+    "league": "Малави",
+    "url": "https://www.fam.org.my"
+  },
+  {
+    "id": 61,
+    "country": "Малайзия",
+    "league": "Малайзия",
+    "url": "https://www.malaysianfootballleague.com"
+  },
+  {
+    "id": 62,
+    "country": "Мали",
+    "league": "Мали",
+    "url": "https://www.malifootball.com/"
+  },
+  {
+    "id": 63,
+    "country": "Малдивы",
+    "league": "Малдивы",
+    "url": "https://maldivesfootball.com/"
+  },
+  {
+    "id": 64,
+    "country": "Малдивы",
+    "league": "Малдивы",
+    "url": "https://www.mfa.com.mt"
+  },
+  {
+    "id": 65,
+    "country": "Мальта",
+    "league": "Мальта",
+    "url": "https://www.maltafootball.com"
+  },
+  {
+    "id": 66,
+    "country": "Марокко",
+    "league": "Марокко",
+    "url": "https://www.frmf.ma"
+  },
+  {
+    "id": 67,
+    "country": "Мексика",
+    "league": "Мексика",
+    "url": "https://fmf.mx/#/"
+  },
+  {
+    "id": 68,
+    "country": "Мозамбик",
+    "league": "Мозамбик",
+    "url": "https://www.fmf.co.mz/"
+  },
+  {
+    "id": 69,
+    "country": "Молдова",
+    "league": "Молдова",
+    "url": "https://www.fmf.md"
+  },
+  {
+    "id": 70,
+    "country": "Непал",
+    "league": "Непал",
+    "url": "https://the-anfa.com/"
+  },
+  {
+    "id": 71,
+    "country": "Нигерия",
+    "league": "Нигерия",
+    "url": "https://npfl.ng"
+  },
+  {
+    "id": 72,
+    "country": "Нидерланды",
+    "league": "Чемпионат Нидерландов",
+    "url": "https://www.vi.nl"
+  },
+  {
+    "id": 73,
+    "country": "Нидерланды",
+    "league": "Кубок",
+    "url": "https://www.totoknvbbeker.nl/"
+  },
+  {
+    "id": 74,
+    "country": "Нидерланды",
+    "league": "KNVB",
+    "url": "https://www.knvb.nl"
+  },
+  {
+    "id": 75,
+    "country": "Нидерланды",
+    "league": "KITCHEN CHAMPION DIVISION",
+    "url": "https://keukenkampioendivisie.nl"
+  },
+  {
+    "id": 76,
+    "country": "Никарагуа",
+    "league": "Никарагуа",
+    "url": "https://www.ligaprimera.com"
+  },
+  {
+    "id": 77,
+    "country": "Новая Зеландия",
+    "league": "Новая Зеландия",
+    "url": "https://www.nzfootball.co.nz"
+  },
+  {
+    "id": 78,
+    "country": "Норвегия",
+    "league": "Норвегия",
+    "url": "https://www.eliteserien.no"
+  },
+  {
+    "id": 79,
+    "country": "Норвегия",
+    "league": "Норвегия",
+    "url": "https://www.fotball.no"
+  },
+  {
+    "id": 80,
+    "country": "ОАЭ",
+    "league": "ОАЭ",
+    "url": "https://www.uaefa.ae"
+  },
+  {
+    "id": 81,
+    "country": "ОАЭ",
+    "league": "ОАЭ PRO LEAGUE",
+    "url": "https://www.uaeproleague.ae"
+  },
+  {
+    "id": 82,
+    "country": "Океания",
+    "league": "Океания",
+    "url": "https://www.oceaniafootball.com/"
+  },
+  {
+    "id": 83,
+    "country": "Оман",
+    "league": "Оман",
+    "url": "https://ofa.om/ar/"
+  },
+  {
+    "id": 84,
+    "country": "Пакистан",
+    "league": "Пакистан",
+    "url": "https://www.footballpakistan.com"
+  },
+  {
+    "id": 85,
+    "country": "Панама",
+    "league": "Панама",
+    "url": "https://lpf.com.pa/"
+  },
+  {
+    "id": 86,
+    "country": "Папуа Новая Гвинея",
+    "league": "Папуа Новая Гвинея",
+    "url": "https://www.pngfootball.com.pg/"
+  },
+  {
+    "id": 87,
+    "country": "Парагвай",
+    "league": "Парагвай",
+    "url": "https://www.apf.org.py"
+  },
+  {
+    "id": 88,
+    "country": "Перу",
+    "league": "Перу",
+    "url": "https://www.foxsports.com/"
+  },
+  {
+    "id": 89,
+    "country": "Польша",
+    "league": "Польша",
+    "url": "https://www.ekstraklasa.org"
+  },
+  {
+    "id": 90,
+    "country": "Польша",
+    "league": "Польша 2",
+    "url": "https://www.pzpn.pl"
+  },
+  {
+    "id": 91,
+    "country": "Таджикистан",
+    "league": "Таджикистан",
+    "url": "https://fft.tj/"
+  },
+  {
+    "id": 92,
+    "country": "Таджикистан 2",
+    "league": "Таджикистан 2",
+    "url": "https://tfl.tj"
+  },
+  {
+    "id": 93,
+    "country": "Таиланд",
+    "league": "Таиланд",
+    "url": "https://www.thaileague.co.th"
+  },
+  {
+    "id": 94,
+    "country": "Танзания",
+    "league": "Танзания",
+    "url": "https://www.tff.or.tz"
+  },
+  {
+    "id": 95,
+    "country": "Того",
+    "league": "Того",
+    "url": "https://www.ftftogo.com/"
+  },
+  {
+    "id": 96,
+    "country": "Тринидад и Тобаго",
+    "league": "Тринидад и Тобаго",
+    "url": "https://int.soccerway.com/"
+  },
+  {
+    "id": 97,
+    "country": "Тунис",
+    "league": "Тунис",
+    "url": "https://www.ftf.org.tn"
+  },
+  {
+    "id": 98,
+    "country": "Турция",
+    "league": "Турция",
+    "url": "https://www.tff.org"
+  },
+  {
+    "id": 99,
+    "country": "Уганда",
+    "league": "Уганда",
+    "url": "https://www.upl.co.ug"
+  },
+  {
+    "id": 100,
+    "country": "Уганда 2",
+    "league": "Уганда 2",
+    "url": "https://www.fufa.co.ug"
+  },
+  {
+    "id": 101,
+    "country": "Узбекистан",
+    "league": "Узбекистан",
+    "url": "https://pfl.uz/"
+  },
+  {
+    "id": 102,
+    "country": "Украина",
+    "league": "Украина",
+    "url": "https://www.upl.ua"
+  },
+  {
+    "id": 103,
+    "country": "Украина 2",
+    "league": "Украина 2",
+    "url": "https://pfl.ua"
+  },
+  {
+    "id": 104,
+    "country": "Уругвай",
+    "league": "Уругвай",
+    "url": "http://www.auf.org.uy"
+  },
+  {
+    "id": 105,
+    "country": "Уэльс",
+    "league": "Уэльс",
+    "url": "https://faw.cymru/"
+  },
+  {
+    "id": 106,
+    "country": "Фарерские острова",
+    "league": "Фарерские острова",
+    "url": "https://www.fsf.fo"
+  },
+  {
+    "id": 107,
+    "country": "Филипинны",
+    "league": "Филипинны",
+    "url": "https://pff.org.ph/"
+  },
+  {
+    "id": 108,
+    "country": "Финландия",
+    "league": "Финландия",
+    "url": "https://www.veikkausliiga.com"
+  },
+  {
+    "id": 109,
+    "country": "Финландия 2",
+    "league": "Финландия 2",
+    "url": "https://www.palloliitto.fi"
+  },
+  {
+    "id": 110,
+    "country": "Франция",
+    "league": "Франция",
+    "url": "https://www.lfp.fr"
+  },
+  {
+    "id": 111,
+    "country": "Франция",
+    "league": "Чемпионат Франции",
+    "url": "https://ligue1.com"
+  },
+  {
+    "id": 112,
+    "country": "Франция",
+    "league": "Лига 1",
+    "url": "https://ligue1.com/en/calendar"
+  },
+  {
+    "id": 113,
+    "country": "Франция",
+    "league": "Лига 2",
+    "url": "https://ligue1.fr/fr/competitions/ligue2bkt"
+  },
+  {
+    "id": 114,
+    "country": "Хорватия",
+    "league": "Хорватия",
+    "url": "https://hns.family/en"
+  },
+  {
+    "id": 115,
+    "country": "Чернагория",
+    "league": "Чернагория",
+    "url": "https://www.fscg.me"
+  },
+  {
+    "id": 116,
+    "country": "Чехия",
+    "league": "Чехия",
+    "url": "https://www.fotbal.cz"
+  },
+  {
+    "id": 117,
+    "country": "Чили",
+    "league": "Чили",
+    "url": "https://www.anfp.cl"
+  },
+  {
+    "id": 118,
+    "country": "Швецария",
+    "league": "Швецария",
+    "url": "https://www.sfl.ch"
+  },
+  {
+    "id": 119,
+    "country": "Швецария 2",
+    "league": "Швецария 2",
+    "url": "https://www.football.ch"
+  },
+  {
+    "id": 120,
+    "country": "Швеция",
+    "league": "Швеция",
+    "url": "https://www.svenskfotboll.se"
+  },
+  {
+    "id": 121,
+    "country": "Швеция",
+    "league": "Чемпионат Швеции",
+    "url": "https://www.allsvenskan.se"
+  },
+  {
+    "id": 122,
+    "country": "Швеция",
+    "league": "SUPERETTAN",
+    "url": "https://www.superettan.se"
+  },
+  {
+    "id": 123,
+    "country": "Швеция",
+    "league": "1-й Дивизон",
+    "url": "https://ettanfotboll.se/"
+  },
+  {
+    "id": 124,
+    "country": "Швеция",
+    "league": "2-й Дивизон",
+    "url": "https://www.svenskfotboll.se/"
+  },
+  {
+    "id": 125,
+    "country": "Шотландия",
+    "league": "Шотландия",
+    "url": "https://spfl.co.uk/"
+  },
+  {
+    "id": 126,
+    "country": "Эквадор",
+    "league": "Эквадор",
+    "url": "https://www.ligapro.ec/"
+  },
+  {
+    "id": 127,
+    "country": "Эстония",
+    "league": "Эстония",
+    "url": "https://www.jalgpall.ee"
+  },
+  {
+    "id": 128,
+    "country": "Эфопия",
+    "league": "Эфопия",
+    "url": "https://int.soccerway.com/"
+  }
+]
